@@ -10,4 +10,4 @@ Topics:
 
 ## Git Basics Practice
 
-This branch is created to practice Git branching, commits, and Pull Requests.
+This branch is created to practice Git branching, commits, and Pull Request.
