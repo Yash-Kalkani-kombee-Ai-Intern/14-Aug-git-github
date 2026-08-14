@@ -1,6 +1,6 @@
 # GitHub Practice
 
-This repository is created to practice Git and GitHub concepts.
+This repository is created to practice Git and GitHub concepts - MAIN VERSION.
 
 Topics:
 - Git basics
