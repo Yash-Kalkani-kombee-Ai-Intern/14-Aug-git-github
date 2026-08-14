@@ -7,3 +7,7 @@ Topics:
 - Branching
 - Pull Requests
 - Merge Conflicts
+
+## Git Basics Practice
+
+This branch is created to practice Git branching, commits, and Pull Requests.
